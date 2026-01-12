@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <title>CLALA – Smart Learning</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🧠 Cognitive Load–Aware Learning Assistant</h1>
+        <button class="btn toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+        <p class="subtitle">Adaptive learning based on mental effort</p>
+
+        <div class="card">
+            <h3>Learning Content</h3>
+            <p id="content">
+                Learning is the process of acquiring knowledge through experience and study.
+            </p>
+
+            <button class="btn secondary" onclick="pause()">⏸ Pause</button>
+        </div>
+        <div class="card">
+            <h3>📝 Quick Quiz</h3>
+
+            <p id="question"></p>
+
+            <div class="quiz-buttons">
+                <button class="btn" onclick="answerQuiz(0)">Option A</button>
+                <button class="btn" onclick="answerQuiz(1)">Option B</button>
+                <button class="btn" onclick="answerQuiz(2)">Option C</button>
+                <button class="btn" onclick="answerQuiz(3)">Option D</button>
+            </div>
+        </div>
+
+
+    </div>
+
+
+    <div class="card">
+        <h3>Cognitive Load Status</h3>
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+        <p id="result">Waiting for interaction...</p>
+
+        <div class="card">
+            <h3>📊 Cognitive Load History</h3>
+            <ul id="history"></ul>
+        </div>
+        <div class="card">
+            <h3>🥧 Cognitive Load Distribution</h3>
+            <canvas id="pieChart" height="250"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>📈 Cognitive Load Analysis</h3>
+
+        </div>
+
+
+
+    </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
